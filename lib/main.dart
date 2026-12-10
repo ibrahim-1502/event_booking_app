@@ -1,4 +1,5 @@
 import 'package:event_booking_app/bottomnav/bottomnav.dart';
+import 'package:event_booking_app/pages/detail/detail_page.dart';
 import 'package:event_booking_app/pages/home/home.dart';
 import 'package:flutter/material.dart';
 
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: BottomNav()
+      home: DetailPage()
     );
   }
 }
